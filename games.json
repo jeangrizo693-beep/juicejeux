@@ -1,0 +1,56 @@
+[
+  {
+    "titre": "SuperTuxKart",
+    "genre": "Course",
+    "plateforme": "Windows, Mac, Linux, Android",
+    "licence": "Open source",
+    "image": "",
+    "description": "Jeu de course de karts avec pistes variées, modes solo et multijoueur en ligne.",
+    "lien": "https://supertuxkart.net/Download"
+  },
+  {
+    "titre": "0 A.D.",
+    "genre": "Stratégie",
+    "plateforme": "Windows, Mac, Linux",
+    "licence": "Open source",
+    "image": "",
+    "description": "Jeu de stratégie en temps réel historique, dans l'esprit d'Age of Empires.",
+    "lien": "https://play0ad.com/download/"
+  },
+  {
+    "titre": "Luanti (ex-Minetest)",
+    "genre": "Bac à sable",
+    "plateforme": "Windows, Mac, Linux, Android",
+    "licence": "Open source",
+    "image": "",
+    "description": "Moteur de jeu voxel à la Minecraft, avec des milliers de mods et de jeux communautaires.",
+    "lien": "https://www.luanti.org/downloads/"
+  },
+  {
+    "titre": "Veloren",
+    "genre": "RPG",
+    "plateforme": "Windows, Mac, Linux",
+    "licence": "Open source",
+    "image": "",
+    "description": "RPG multijoueur voxel en monde ouvert, inspiré de Cube World et Zelda.",
+    "lien": "https://veloren.net/download/"
+  },
+  {
+    "titre": "OpenTTD",
+    "genre": "Gestion",
+    "plateforme": "Windows, Mac, Linux",
+    "licence": "Open source",
+    "image": "",
+    "description": "Construisez et gérez un réseau de transport (trains, bus, avions, bateaux).",
+    "lien": "https://www.openttd.org/downloads/openttd-releases/latest"
+  },
+  {
+    "titre": "Mindustry",
+    "genre": "Stratégie",
+    "plateforme": "Windows, Mac, Linux, Android",
+    "licence": "Open source",
+    "image": "",
+    "description": "Tower defense et automatisation d'usines : extraire, produire, défendre.",
+    "lien": "https://mindustrygame.github.io/"
+  }
+]

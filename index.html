@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mon catalogue de jeux gratuits</title>
+  <meta name="description" content="Jeux gratuits et légaux : open source, free-to-play et créations perso.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="entete">
+    <h1>Jeux gratuits, liens officiels</h1>
+    <p>Des jeux open source, gratuits ou créés par moi. Chaque lien mène au site de l'auteur.</p>
+    <input id="recherche" type="search" placeholder="Rechercher un jeu…" aria-label="Rechercher un jeu">
+    <div id="filtres" class="filtres" role="group" aria-label="Filtrer par genre"></div>
+  </header>
+
+  <main>
+    <p id="compteur" class="compteur" aria-live="polite"></p>
+    <section id="grille" class="grille"></section>
+  </main>
+
+  <footer class="pied">
+    <p>Un lien mort ? <a href="https://github.com/VOTREPSEUDO/VOTREPSEUDO.github.io/issues/new">Signalez-le ici</a>.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

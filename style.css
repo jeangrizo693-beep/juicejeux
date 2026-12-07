@@ -1,0 +1,94 @@
+:root {
+  --fond: #1b1633;
+  --surface: #2a2350;
+  --bord: #3d3470;
+  --texte: #f3f0ff;
+  --discret: #b4acd6;
+  --accent: #ffb703;
+  --accent-texte: #231a00;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+.entete { max-width: 960px; margin: 0 auto; padding: 3rem 1.25rem 1rem; }
+.entete h1 { font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.1; margin: 0 0 .75rem; }
+.entete p { color: var(--discret); max-width: 60ch; margin: 0 0 1.5rem; }
+
+#recherche {
+  width: 100%;
+  max-width: 420px;
+  padding: .75rem 1rem;
+  border: 2px solid var(--bord);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--texte);
+  font-size: 1rem;
+}
+
+.filtres { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+
+.filtres button {
+  padding: .45rem .9rem;
+  border: 2px solid var(--bord);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--texte);
+  font: inherit;
+  cursor: pointer;
+}
+.filtres button[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-texte);
+  font-weight: 600;
+}
+
+main { max-width: 960px; margin: 0 auto; padding: 0 1.25rem 2rem; }
+.compteur { color: var(--discret); }
+
+.grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.25rem; }
+
+.carte {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 2px solid var(--bord);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.carte img, .carte .visuel {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: var(--bord);
+}
+.carte .corps { display: flex; flex-direction: column; gap: .5rem; padding: 1rem; flex: 1; }
+.carte h2 { margin: 0; font-size: 1.2rem; }
+.carte .meta { color: var(--discret); font-size: .9rem; margin: 0; }
+.carte .desc { margin: 0; flex: 1; }
+
+.carte a {
+  align-self: flex-start;
+  padding: .5rem 1rem;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--accent-texte);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.pied { max-width: 960px; margin: 0 auto; padding: 1rem 1.25rem 3rem; color: var(--discret); }
+.pied a { color: var(--accent); }
